@@ -1,0 +1,16 @@
+# Publication types.
+# Each item in the list corresponds to an item in the language packs.
+types = [
+  "pub_uncat",
+  "pub_journal",
+  "pub_preprint",
+  "pub_working",
+  "pub_conf",
+  "pub_podium",
+  "pub_poster",
+  "pub_thesis",
+  "pub_book",
+  "pub_book_section"
+  #"pub_report",
+  # "pub_patent"
+]

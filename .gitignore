@@ -1,0 +1,10 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+Thumbs.db
+/public/
+/resources/
+content/blog/potential-posts\.md
+.hugo_build.lock
