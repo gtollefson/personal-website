@@ -1,5 +1,5 @@
 ---
-bio: Fourth-year PhD candidate in Pathobiology at Brown University and Oliver Cromwell Gorton Arnold Biological Pre-doctoral Fellow. Research interests include malaria molecular surveillance, infectious disease genomics, and bioinformatics. Previously at Rhode Island Hospital (Cancer Bioinformatics) and Women & Infants Hospital (Maternal and Fetal Medicine).
+bio: Pathobiology PhD candidate at Brown University with a decade of experience bridging wet-lab molecular biology and high-performance computing. Eight peer-reviewed publications across human genomics, infectious disease, and structural biology.
 education:
   courses:
   - course: PhD in Pathobiology
@@ -40,8 +40,10 @@ superuser: true
 title: George A. Tollefson
 ---
 
-I am a fourth-year PhD candidate in Pathobiology at Brown University and an [Oliver Cromwell Gorton Arnold Biological Pre-doctoral Fellow](https://www.brown.edu/academics/biology/about/fellowships), working in the [Bailey Lab](https://baileylab.org/). My research focuses on malaria molecular surveillance, drug resistance, and infectious disease genomics.
+I am a Pathobiology PhD candidate at Brown University with a decade of experience bridging the gap between wet-lab molecular biology and high-performance computing. My career has focused on developing innovative tools and assays for complex biomedical challenges, resulting in a publication history of eight peer-reviewed works across human genomics, infectious disease, and structural biology. I specialize in the development of targeted nanopore sequencing methods and custom computational frameworks for second and third-generation genomic data.
 
-I developed [VIVA](https://github.com/compbiocore/VariantVisualization.jl) (first author, *Scientific Reports*) for VCF visualization and [INDELfindR](https://github.com/TranslationalBioinformaticsLab/INDELfindR) for complex indel detection. I am a core team member on projects modeling frontline drug resistance throughout East Africa and publishing on minimum and optimal standards for malaria molecular surveillance—including the Ethiopia artemisinin resistance work (*PLOS Pathogens*, significant contribution to analyses, approach, and visualizations). I have also contributed to protein interaction network analyses in preterm birth and preeclampsia. Founding President of the URI Student Chapter of the American Society for Microbiology.
+My professional background includes four years as a clinical researcher at Rhode Island's leading hospitals, where I led the development of immediate-utility tools like [VIVA](https://github.com/compbiocore/VariantVisualization.jl) for variant visualization and [INDELfindR](https://github.com/TranslationalBioinformaticsLab/INDELfindR) for oncology diagnostics. I have served as a core team member on large-scale genomic projects investigating the genetic architecture of preterm birth, preeclampsia, and fungal pathogen transcriptomics. My work also extends into predictive modeling, where I have developed workflows for protein-DNA binding and structural stability analysis.
+
+Currently, I am pioneering high-throughput genomic surveillance platforms that integrate custom wet-lab barcoding with optimized software to analyze tens of thousands of samples. By applying long-read sequencing to study antimalarial drug resistance in sub-Saharan Africa, I am providing the evidence necessary to pivot global health policy from reactive containment to targeted elimination. Whether I am building analytical pipelines or leading departmental bioinformatics initiatives, my goal is to create the integrated technical platforms that define the future of human health.
 
 {{< icon name="download" pack="fas" >}} {{< staticref "cv-resume/Tollefson_CV_2026.pdf" "newtab" >}}Download my CV{{< /staticref >}}
