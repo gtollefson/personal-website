@@ -1,0 +1,43 @@
+{{- $pe := site.Data.site.page_enter -}}
+<div
+  id="page-loader"
+  class="page-loader"
+  role="status"
+  aria-live="polite"
+  aria-label="Loading"
+  data-loader-ms="{{ $pe.loader_ms | default 1000 }}"
+>
+  <div class="page-loader__inner">
+    <svg class="page-loader__dna" viewBox="0 0 40 56" width="40" height="56" aria-hidden="true">
+      <defs>
+        <linearGradient id="dna-loader-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#1b4d6e" stop-opacity="0.85" />
+          <stop offset="100%" stop-color="#2a6f94" stop-opacity="1" />
+        </linearGradient>
+      </defs>
+      <path
+        class="page-loader__strand page-loader__strand--a"
+        fill="none"
+        stroke="url(#dna-loader-grad)"
+        stroke-width="2"
+        stroke-linecap="round"
+        d="M12 4 C22 14, 18 28, 12 38 C6 48, 10 52, 12 52"
+      />
+      <path
+        class="page-loader__strand page-loader__strand--b"
+        fill="none"
+        stroke="url(#dna-loader-grad)"
+        stroke-width="2"
+        stroke-linecap="round"
+        d="M28 4 C18 14, 22 28, 28 38 C34 48, 30 52, 28 52"
+      />
+      <g class="page-loader__rungs" stroke="#1b4d6e" stroke-width="1.5" stroke-linecap="round" opacity="0.45">
+        <line x1="14" y1="12" x2="26" y2="12" />
+        <line x1="11" y1="22" x2="29" y2="22" />
+        <line x1="14" y1="32" x2="26" y2="32" />
+        <line x1="11" y1="42" x2="29" y2="42" />
+      </g>
+    </svg>
+    <span class="page-loader__label">Loading</span>
+  </div>
+</div>

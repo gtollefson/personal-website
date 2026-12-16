@@ -32,8 +32,129 @@ body {
   background: var(--bg);
 }
 
-body.dna-intro-active {
+body.dna-intro-active,
+body.is-page-loading {
   overflow: hidden;
+}
+
+/* —— Page enter: themed loader + section reveal —— */
+.page-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(ellipse 90% 70% at 50% 100%, var(--accent-light) 0%, transparent 55%),
+    linear-gradient(180deg, #f7fafb 0%, var(--bg) 55%, var(--white) 100%);
+  transition: opacity 0.42s ease, visibility 0.42s ease;
+}
+
+.page-loader--out {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.page-loader__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.page-loader__dna {
+  display: block;
+  animation: dna-loader-calm 2.2s ease-in-out infinite;
+}
+
+.page-loader__strand--b {
+  animation: dna-loader-shift 2.2s ease-in-out infinite;
+}
+
+.page-loader__rungs {
+  animation: dna-loader-rungs 2.2s ease-in-out infinite;
+}
+
+@keyframes dna-loader-calm {
+  0%,
+  100% {
+    opacity: 0.72;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-2px);
+  }
+}
+
+@keyframes dna-loader-shift {
+  0%,
+  100% {
+    opacity: 0.9;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes dna-loader-rungs {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.55;
+  }
+}
+
+.page-loader__label {
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.is-page-loading .site-header,
+.is-page-loading main,
+.is-page-loading .site-footer {
+  visibility: hidden;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity 0.55s ease,
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal--title {
+  transform: translateY(8px);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.page-enter-complete .reveal {
+  opacity: 1;
+  transform: none;
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-loader {
+    display: none !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }
 
 a {
@@ -46,103 +167,42 @@ img {
   display: block;
 }
 
-/* —— DNA intro (curtain unzip) —— */
+/* —— DNA intro (canvas helix) —— */
 .dna-intro {
   position: fixed;
   inset: 0;
   z-index: 9999;
   pointer-events: auto;
   overflow: hidden;
+  opacity: 1;
+  transition: opacity 0.45s ease;
+  background:
+    radial-gradient(ellipse 70% 55% at 88% 92%, rgba(120, 20, 40, 0.55) 0%, transparent 55%),
+    radial-gradient(ellipse 50% 40% at 12% 78%, rgba(80, 10, 30, 0.35) 0%, transparent 50%),
+    #000000;
 }
 
 .dna-intro--done {
   pointer-events: none;
-}
-
-.dna-intro__center {
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  background: var(--white);
-  z-index: 1;
-  transition: opacity 0.5s ease 0.9s;
-}
-
-.dna-intro--play .dna-intro__center {
   opacity: 0;
 }
 
-.dna-intro__label {
-  font-size: 1.1rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--muted);
-  opacity: 0;
-  animation: label-in 0.8s ease forwards;
-}
-
-@keyframes label-in {
-  to {
-    opacity: 1;
-  }
-}
-
-.dna-intro__curtain {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  width: 50%;
-  background: var(--accent);
-  z-index: 2;
-  transition: transform 1.35s cubic-bezier(0.65, 0, 0.2, 1) 0.55s;
-  overflow: hidden;
-}
-
-.dna-intro__curtain--left {
-  left: 0;
-  transform-origin: left center;
-}
-
-.dna-intro__curtain--right {
-  right: 0;
-  transform-origin: right center;
-}
-
-.dna-intro--play .dna-intro__curtain--left {
-  transform: translateX(-102%);
-}
-
-.dna-intro--play .dna-intro__curtain--right {
-  transform: translateX(102%);
-}
-
-.dna-intro--done .dna-intro__curtain {
-  opacity: 0;
-  transition: opacity 0.4s ease;
-}
-
-.dna-strand {
+#dna-intro-canvas {
+  display: block;
   width: 100%;
   height: 100%;
-  opacity: 0.35;
 }
 
-.dna-backbone {
-  stroke: rgba(255, 255, 255, 0.9);
-  stroke-width: 3;
-  vector-effect: non-scaling-stroke;
-}
-
-.dna-rungs {
-  stroke: rgba(255, 255, 255, 0.55);
-  stroke-width: 2;
-  vector-effect: non-scaling-stroke;
-  transition: opacity 0.4s ease 0.2s;
-}
-
-.dna-intro--play .dna-rungs {
-  opacity: 0;
+.dna-intro__vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 80% 70% at 50% 45%,
+    transparent 35%,
+    rgba(0, 0, 0, 0.35) 100%
+  );
+  mix-blend-mode: multiply;
 }
 
 .dna-intro__skip {
@@ -153,15 +213,16 @@ img {
   font: inherit;
   font-size: 0.85rem;
   padding: 0.45rem 0.85rem;
-  border: 1px solid rgba(255, 255, 255, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.35);
   border-radius: 999px;
-  background: rgba(0, 0, 0, 0.25);
-  color: #fff;
+  background: rgba(6, 16, 28, 0.45);
+  color: rgba(255, 255, 255, 0.9);
   cursor: pointer;
+  backdrop-filter: blur(6px);
 }
 
 .dna-intro__skip:hover {
-  background: rgba(0, 0, 0, 0.4);
+  background: rgba(6, 16, 28, 0.65);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -294,6 +355,25 @@ img {
 .chips--sm li {
   font-size: 0.75rem;
   font-weight: 500;
+}
+
+.chips--awards {
+  margin-top: 0.35rem;
+}
+
+.chips--awards li {
+  background: linear-gradient(135deg, rgba(255, 248, 235, 0.95), rgba(232, 241, 246, 0.95));
+  color: #3d2e14;
+  border: 1px solid rgba(180, 140, 60, 0.35);
+  font-weight: 600;
+}
+
+.about-awards {
+  margin: 0.5rem 0 0;
+  padding-left: 1.1rem;
+  max-width: 42rem;
+  color: var(--muted);
+  font-size: 0.95rem;
 }
 
 .btn-row {
@@ -521,6 +601,15 @@ img {
 
 .section--contact {
   padding-bottom: 4rem;
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
 }
 
 .site-footer {

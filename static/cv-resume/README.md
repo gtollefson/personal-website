@@ -1,11 +1,18 @@
-# Add your CV here
+# Public CV on the website
 
-**Put your current CV PDF in this folder with exactly this filename:**
+The hero **Download CV** button uses the path in `data/site.yaml` → `links.cv`.
+
+Current file:
 
 ```
-cv.pdf
+Tollefson_CV_Dec2026_web.pdf
 ```
 
-Full path: `static/cv-resume/cv.pdf`
+## Updating after edits
 
-The About section on your site will show a "Download my CV" link that points to this file.
+1. Edit source: `content/Tollefson_website_bundle/02_Tollefson_CV_Dec2026.md` (and/or variants under `content/building_resources/cv/`).
+2. Update Word if you use `content/Tollefson_website_bundle/03_Tollefson_CV_Dec2026.docx`.
+3. Export PDF here with the same filename (or update `links.cv` if you rename).
+4. Confirm the header includes LinkedIn: `linkedin.com/in/georgeatollefson`.
+
+Private CV workflow and agent instructions: `content/building_resources/cv/CLAUDE.md`.

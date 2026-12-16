@@ -10,11 +10,26 @@
   {{ block "head" . }}{{ end }}
 </head>
 <body>
+  {{- $siteData := site.Data.site -}}
+  {{- if $siteData.intro.enabled -}}
   {{ partial "intro-dna.html" . }}
+  {{- end -}}
+  {{- if $siteData.page_enter.enabled -}}
+  {{ partial "page-loader.html" . }}
+  {{- end -}}
   {{ block "main" . }}{{ end }}
-  {{ $intro := resources.Get "js/intro.js" | minify | fingerprint }}
   {{ $sitejs := resources.Get "js/site.js" | minify | fingerprint }}
+  {{- if $siteData.page_enter.enabled -}}
+  {{ $pageEnter := resources.Get "js/page-enter.js" | minify | fingerprint }}
+  <script src="{{ $pageEnter.RelPermalink }}" defer></script>
+  {{- end -}}
+  {{- if $siteData.intro.enabled -}}
+  <script src="{{ "js/three.min.js" | relURL }}"></script>
+  {{ $dna := resources.Get "js/dna-helix.js" | minify | fingerprint }}
+  {{ $intro := resources.Get "js/intro.js" | minify | fingerprint }}
+  <script src="{{ $dna.RelPermalink }}" defer></script>
   <script src="{{ $intro.RelPermalink }}" defer></script>
+  {{- end -}}
   <script src="{{ $sitejs.RelPermalink }}" defer></script>
 </body>
 </html>

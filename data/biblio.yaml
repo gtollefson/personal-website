@@ -224,7 +224,7 @@ manuscripts_in_preparation:
     title: "MIPTools: an end-to-end framework for molecular inversion probe design and analysis"
     status: "Manuscript in preparation"
     authorship: first
-    role: "Co-developer and first author"
+    role: "Developer"
     code: "https://github.com/bailey-lab/MIPTools"
     note: "Working title [CONFIRM]. Do not show benchmark numbers until George confirms them."
 

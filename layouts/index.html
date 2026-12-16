@@ -30,6 +30,11 @@
           <li>{{ . }}</li>
           {{ end }}
         </ul>
+        {{ with $site.hero.awards }}
+        <ul class="chips chips--awards" aria-label="Awards and fellowships">
+          {{ range . }}<li>{{ . }}</li>{{ end }}
+        </ul>
+        {{ end }}
         <div class="btn-row">
           <a class="btn btn--primary" href="{{ $site.links.cv | relURL }}">Download CV</a>
           <a class="btn btn--ghost" href="{{ $site.links.scholar }}">Google Scholar</a>
@@ -53,7 +58,11 @@
       {{ end }}
     </ul>
     <p class="meta-line">{{ $site.about.education }}</p>
-    <p class="meta-line">{{ $site.about.fellowship }}</p>
+    {{ with $site.about.awards }}
+    <ul class="about-awards">
+      {{ range . }}<li>{{ . }}</li>{{ end }}
+    </ul>
+    {{ end }}
   </section>
 
   <section id="work" class="section">
@@ -222,6 +231,12 @@
   <section id="contact" class="section section--contact">
     <h2>Contact</h2>
     <p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+    <ul class="contact-links">
+      <li><a href="{{ $site.links.linkedin }}">LinkedIn</a></li>
+      <li><a href="{{ $site.links.github }}">GitHub</a></li>
+      <li><a href="{{ $site.links.scholar }}">Google Scholar</a></li>
+      <li><a href="{{ $site.links.orcid }}">ORCID</a></li>
+    </ul>
   </section>
 </main>
 

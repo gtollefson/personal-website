@@ -4,7 +4,7 @@ tools:
   - name: MIPTools
     repo: "https://github.com/bailey-lab/MIPTools"
     docs: "https://miptools.readthedocs.io"
-    role: "Co-developer and first author"
+    role: "Developer"
     status: "Manuscript in preparation"
     one_liner: "End-to-end framework for molecular inversion probe (MIP) targeted sequencing, from probe design to geographic prevalence maps."
     details:
@@ -22,7 +22,7 @@ tools:
   - name: VIVA (VIsualization of VAriants)
     repo: "https://github.com/compbiocore/VariantVisualization.jl"
     paper_doi: "10.1038/s41598-019-49114-z"
-    role: "Lead developer and first author"
+    role: "Developer"
     one_liner: "Command-line tool for visualizing and filtering genotype and read-depth data in multi-sample VCF files."
     stack: [Julia]
     tags: ["Tools/Pipelines", "Human genetics"]
