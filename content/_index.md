@@ -1,5 +1,3 @@
 ---
-summary: null
-title: null
-type: widget_page
+title: George A. Tollefson
 ---

@@ -1,0 +1,235 @@
+# Structured publication data for the website. Source of truth: 02_Tollefson_CV_Dec2026.md + PubMed.
+# Fields marked [CONFIRM]/[GEORGE TO ...] are DRAFTS: ask George before publishing them.
+# figure1_license: verify on each article page before reusing Figure 1.
+
+peer_reviewed:
+  - id: tollefson-kenya-2026
+    year: 2026
+    title: "Two decades of molecular surveillance in Kenya reveal shifting Plasmodium falciparum drug resistance mutations linked to frontline drug changes"
+    authors: "Tollefson GA, Opot BH, Maina TK, Juma DW, Okoth RO, Juma JA, Chemwor G, Mwakio EW, Fola AA, Onge'cha JM, Ogutu BR, Crudale RM, Bailey JA, Akala HM"
+    journal: "Am J Trop Med Hyg"
+    citation_detail: "2026 Nov 6 [Epub ahead of print]"
+    doi: "10.4269/ajtmh.25-0513"
+    url: "https://doi.org/10.4269/ajtmh.25-0513"
+    pmid: "42993972"
+    pmcid: "PMC13770347"
+    preprint_doi: "10.1101/2025.07.15.25331603"
+    authorship: "first"
+    tags: ["Pathogen genomics", "Population genetics", "Tools/Pipelines"]
+    my_role: "First author. [CONFIRM wording] Led genotyping data analysis of 625 P. falciparum infections collected 1998-2021 with an 815-probe MIP panel across 14 drug-resistance genes; statistical comparisons across three antimalarial policy eras; figures and manuscript."
+    takeaway: "Over 23 years, Kenyan parasite drug-resistance mutations tracked each national change in frontline antimalarial policy."
+    publisher: "ASTMH (AJTMH)"
+    figure1_license: "Check article page ('View license' link)"
+
+  - id: young-lancetid-2026
+    year: 2026
+    title: "Mapping the prevalence of molecular markers of Plasmodium falciparum artemisinin partial resistance in Africa: a systematic review and spatiotemporal modelling study"
+    authors: "Young NW, Meier-Scherling CPG, Cuomo-Dannenburg G, Tollefson GA, Connelly SV, Marglous J, Gyuricza IG, Carey-Ewend K, Kyong-Shin RF, Popkin-Hall ZR, Zeleke AJ, Ishengoma DS, Fola AA, Simkin A, Niaré K, Parr JB, Conrad M, Okell LC, Ruybal-Pesántez S, Watson OJ, Juliano JJ, Bailey JA, Verity R"
+    journal: "Lancet Infect Dis"
+    citation_detail: "2026 Nov;26(11):1154-1165"
+    doi: "10.1016/S1473-3099(26)00237-9"
+    url: "https://doi.org/10.1016/S1473-3099(26)00237-9"
+    pmid: "42413528"
+    pmcid: ""
+    preprint_doi: "10.64898/2025.12.22.25342873"
+    authorship: "co-author"
+    tags: ["Pathogen genomics", "Statistical modeling"]
+    my_role: "Co-author. [GEORGE TO DESCRIBE specific contribution]"
+    takeaway: "[GEORGE TO CONFIRM] Continent-wide spatiotemporal maps of kelch13 artemisinin partial-resistance marker prevalence across Africa."
+    publisher: "Elsevier (The Lancet)"
+    figure1_license: "Possibly not CC BY: check; may need permission or a self-drawn schematic"
+
+  - id: zeleke-plospath-2025
+    year: 2025
+    title: "High prevalence and emerging positive association of kelch13 R622I and HRP2-based RDT negativity in Plasmodium falciparum in northern Ethiopia"
+    authors: "Zeleke AJ, Fola AA, Tollefson GA, Niaré K, Leonetti A, Taropawala O, Marglous J, Crudale R, Brhane BG, Assefa A, Kiyuka P, Parr JB, Hailu A, Tegegne MA, Bailey JA"
+    journal: "PLoS Pathog"
+    citation_detail: "2025 Dec;21(12):e1013771"
+    doi: "10.1371/journal.ppat.1013771"
+    url: "https://doi.org/10.1371/journal.ppat.1013771"
+    pmid: "41379859"
+    pmcid: "PMC12697994"
+    preprint_doi: ""
+    authorship: "co-author"
+    tags: ["Pathogen genomics"]
+    my_role: "Co-author (3rd). [GEORGE TO DESCRIBE specific contribution]"
+    takeaway: "[GEORGE TO CONFIRM] Artemisinin partial-resistance mutation kelch13 R622I is common in northern Ethiopia and increasingly co-occurs with parasites that evade HRP2-based rapid tests."
+    publisher: "PLOS"
+    figure1_license: "CC BY (verify)"
+
+  - id: juliano-ajtmh-2025
+    year: 2025
+    title: "Toward setting minimum and optimal data to report for malaria molecular surveillance with targeted sequencing: the \"what\" and \"why\""
+    authors: "Juliano JJ, Meier-Scherling CPG, Wernsman Young N, Tollefson GA, Connelly SV, Parr JB, Conrad MD, Sadler JM, Hennelly CM, Assefa A, Okell L, Fola AA, Niaré K, Marglous J, Carey-Ewend K, Futila Kyong-Shin R, Gerdes Gyuricza I, Cuomo-Dannenburg G, Ruybal-Pesántez S, Watson OJ, Verity R, Bailey JA"
+    journal: "Am J Trop Med Hyg"
+    citation_detail: "2025 Dec 3;113(6):1169-1177"
+    doi: "10.4269/ajtmh.25-0147"
+    url: "https://doi.org/10.4269/ajtmh.25-0147"
+    pmid: "40997786"
+    pmcid: "PMC12676599"
+    preprint_doi: ""
+    authorship: "co-author"
+    tags: ["Pathogen genomics", "Data standards"]
+    my_role: "Co-author. [GEORGE TO DESCRIBE specific contribution]"
+    takeaway: "[GEORGE TO CONFIRM] Proposes minimum and optimal data-reporting standards for targeted-sequencing malaria surveillance."
+    publisher: "ASTMH (AJTMH)"
+    figure1_license: "Check article page"
+
+  - id: underhill-bmcmedgen-2024
+    year: 2024
+    title: "Transcriptomic analysis delineates preterm prelabor rupture of membranes from preterm labor in preterm fetal membranes"
+    authors: "Underhill LA, Mennella JM, Tollefson GA, Uzun A, Lechner BE"
+    journal: "BMC Med Genomics"
+    citation_detail: "2024 Mar 5;17(1):72"
+    doi: "10.1186/s12920-024-01841-7"
+    url: "https://doi.org/10.1186/s12920-024-01841-7"
+    pmid: "38443884"
+    pmcid: "PMC10916314"
+    preprint_doi: ""
+    authorship: "co-author"
+    tags: ["Human genetics", "Transcriptomics"]
+    my_role: "Co-author. [GEORGE TO DESCRIBE, e.g. RNA-seq pipeline and differential expression analysis]"
+    takeaway: "[GEORGE TO CONFIRM] Fetal-membrane transcriptomes distinguish preterm prelabor rupture of membranes from preterm labor."
+    publisher: "BMC (Springer Nature)"
+    figure1_license: "CC BY (verify)"
+
+  - id: scaffa-antioxidants-2022
+    year: 2022
+    title: "Identification of heme oxygenase-1 as a putative DNA-binding protein"
+    authors: "Scaffa A*, Tollefson GA*, Yao H*, Rizal S, Wallace J, Oulhen N, Carr JF, Hegarty K, Uzun A, Dennery PA"
+    journal: "Antioxidants (Basel)"
+    citation_detail: "2022 Oct 28;11(11):2135"
+    doi: "10.3390/antiox11112135"
+    url: "https://doi.org/10.3390/antiox11112135"
+    pmid: "36358506"
+    pmcid: "PMC9686683"
+    preprint_doi: ""
+    authorship: "co-first"
+    tags: ["Structural modeling", "Genomics"]
+    my_role: "Co-first author. [CONFIRM wording] Protein-DNA docking (ModelX) and stability modeling (FoldX) workflows; genomic analysis."
+    takeaway: "[GEORGE TO CONFIRM] Computational and experimental evidence that HO-1 can bind DNA."
+    publisher: "MDPI"
+    figure1_license: "CC BY (verify)"
+
+  - id: schuster-frontgenet-2022
+    year: 2022
+    title: "Protein network analysis of whole exome sequencing of severe preeclampsia"
+    authors: "Schuster J, Tollefson GA, Zarate V, Agudelo A, Stabila J, Ragavendran A, Padbury J, Uzun A"
+    journal: "Front Genet"
+    citation_detail: "2022;12:765985"
+    doi: "10.3389/fgene.2021.765985"
+    url: "https://doi.org/10.3389/fgene.2021.765985"
+    pmid: "35719905"
+    pmcid: "PMC9201216"
+    preprint_doi: ""
+    authorship: "co-author"
+    tags: ["Human genetics"]
+    my_role: "Second author. [CONFIRM wording] WES variant-calling and annotation pipeline; patient enrollment (150+ patients, per CV); network analysis."
+    takeaway: "[GEORGE TO CONFIRM] Protein-network analysis of exome variants highlights pathways in severe preeclampsia."
+    publisher: "Frontiers"
+    figure1_license: "CC BY (verify)"
+
+  - id: uzun-scirep-2022
+    year: 2022
+    title: "Protein interaction networks define the genetic architecture of preterm birth"
+    authors: "Uzun A, Schuster JS, Stabila J, Zarate V, Tollefson GA, Agudelo A, Kothiyal P, Wong WSW, Padbury J"
+    journal: "Sci Rep"
+    citation_detail: "2022 Jan 10;12(1):438"
+    doi: "10.1038/s41598-021-03427-0"
+    url: "https://doi.org/10.1038/s41598-021-03427-0"
+    pmid: "35013336"
+    pmcid: "PMC8748950"
+    preprint_doi: ""
+    authorship: "co-author"
+    tags: ["Human genetics"]
+    my_role: "Co-author. [GEORGE TO DESCRIBE specific contribution]"
+    takeaway: "[GEORGE TO CONFIRM] Network analysis of genomic variants defines the genetic architecture of preterm birth."
+    publisher: "Springer Nature"
+    figure1_license: "CC BY (verify)"
+
+  - id: bliss-msphere-2021
+    year: 2021
+    title: "Transcription profiles associated with inducible adhesion in Candida parapsilosis"
+    authors: "Bliss JM, Tollefson GA, Cuevas A, Longley SJ, Neale MN, Uzun A, Shaw SK"
+    journal: "mSphere"
+    citation_detail: "2021 Feb 10;6(1):e01071-20"
+    doi: "10.1128/mSphere.01071-20"
+    url: "https://doi.org/10.1128/mSphere.01071-20"
+    pmid: "33568454"
+    pmcid: "PMC8544891"
+    preprint_doi: ""
+    authorship: "co-author"
+    tags: ["Transcriptomics", "Pathogen genomics"]
+    my_role: "Second author. [GEORGE TO DESCRIBE, e.g. RNA-seq analysis]"
+    takeaway: "[GEORGE TO CONFIRM] Transcriptional programs linked to inducible adhesion in the fungal pathogen C. parapsilosis."
+    publisher: "ASM"
+    figure1_license: "CC BY (verify)"
+
+  - id: najrana-pedpulm-2021
+    year: 2021
+    title: "Proteomic analysis of a murine model of lung hypoplasia induced by oligohydramnios"
+    authors: "Najrana T, Ahsan N, Abu-Eid R, Uzun A, Noble L, Tollefson G, Sanchez-Esteban J"
+    journal: "Pediatr Pulmonol"
+    citation_detail: "2021 Aug;56(8):2740-2750"
+    doi: "10.1002/ppul.25525"
+    url: "https://doi.org/10.1002/ppul.25525"
+    pmid: "34102042"
+    pmcid: "PMC8631439"
+    preprint_doi: ""
+    authorship: "co-author"
+    tags: ["Proteomics"]
+    my_role: "Co-author. [GEORGE TO DESCRIBE specific contribution]"
+    takeaway: "[GEORGE TO CONFIRM] Proteomic profiling of lung hypoplasia in a murine oligohydramnios model."
+    publisher: "Wiley"
+    figure1_license: "Likely needs permission (use PMC author manuscript? verify) or skip figure"
+
+  - id: armanious-genomics-2020
+    year: 2020
+    title: "Proteinarium: multi-sample protein-protein interaction analysis and visualization tool"
+    authors: "Armanious D, Schuster J, Tollefson GA, Agudelo A, DeWan AT, Istrail S, Padbury J, Uzun A"
+    journal: "Genomics"
+    citation_detail: "2020 Nov;112(6):4288-4296"
+    doi: "10.1016/j.ygeno.2020.07.028"
+    url: "https://doi.org/10.1016/j.ygeno.2020.07.028"
+    pmid: "32702417"
+    pmcid: "PMC7749048"
+    preprint_doi: ""
+    authorship: "co-author"
+    tags: ["Tools/Pipelines", "Human genetics"]
+    my_role: "Co-author. [GEORGE TO DESCRIBE specific contribution]"
+    takeaway: "Proteinarium: a tool to build and compare protein-protein interaction networks across many samples."
+    publisher: "Elsevier"
+    figure1_license: "Likely needs permission: verify"
+
+  - id: tollefson-viva-2019
+    year: 2019
+    title: "VIVA (VIsualization of VAriants): a VCF file visualization tool"
+    authors: "Tollefson GA, Schuster J, Gelin F, Agudelo A, Ragavendran A, Restrepo I, Stey P, Padbury J, Uzun A"
+    journal: "Sci Rep"
+    citation_detail: "2019 Sep 2;9(1):12648"
+    doi: "10.1038/s41598-019-49114-z"
+    url: "https://doi.org/10.1038/s41598-019-49114-z"
+    pmid: "31477778"
+    pmcid: "PMC6718772"
+    preprint_doi: ""
+    authorship: "first"
+    tags: ["Tools/Pipelines", "Human genetics"]
+    my_role: "First author. [CONFIRM wording] Designed and developed VIVA (Julia), a command-line tool for visualizing and filtering VCF genotype and depth data across samples."
+    takeaway: "VIVA makes large multi-sample VCF files easy to inspect visually, from the command line or Jupyter."
+    publisher: "Springer Nature"
+    figure1_license: "CC BY (verify)"
+
+manuscripts_in_preparation:
+  - id: tollefson-miptools
+    title: "MIPTools: an end-to-end framework for molecular inversion probe design and analysis"
+    status: "Manuscript in preparation"
+    authorship: first
+    role: "Developer"
+    code: "https://github.com/bailey-lab/MIPTools"
+    note: "Working title [CONFIRM]. Do not show benchmark numbers until George confirms them."
+
+conference_abstracts:
+  - id: jimenez-neurooncol-2023
+    citation: "Jimenez-Macias JL, Xu Z, Anthony D, Brodsky A, Tollefson G, Hawkins W, et al. DDEL-04. Modulation of the blood-tumor barrier for improved drug delivery in glioblastoma. Neuro-Oncology. 2023;25(Suppl 5):v101-v102. doi:10.1093/neuonc/noad179.0383."
+    url: "https://doi.org/10.1093/neuonc/noad179.0383"
+    tags: ["Cancer genomics"]

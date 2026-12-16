@@ -1,0 +1,246 @@
+{{ define "main" }}
+{{- $site := site.Data.site -}}
+{{- $profileKey := $site.profile | default "human_genetics" -}}
+{{- $emphasis := index $site.emphasis $profileKey -}}
+{{- $pubs := sort site.Data.biblio.peer_reviewed "year" "desc" -}}
+{{- $copy := $site.featured_copy -}}
+
+<header class="site-header">
+  <nav class="site-nav" aria-label="Primary">
+    <a class="site-nav__brand" href="#top">{{ $site.hero.name }}</a>
+    <ul class="site-nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#software">Software</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero section" aria-labelledby="hero-title">
+    <div class="hero__grid">
+      <div class="hero__text">
+        <h1 id="hero-title">{{ $site.hero.name }}</h1>
+        <p class="hero__tagline">{{ $site.hero.tagline }}</p>
+        <ul class="chips" aria-label="Highlights">
+          {{ range $site.hero.chips }}
+          <li>{{ . }}</li>
+          {{ end }}
+        </ul>
+        {{ with $site.hero.awards }}
+        <ul class="chips chips--awards" aria-label="Awards and fellowships">
+          {{ range . }}<li>{{ . }}</li>{{ end }}
+        </ul>
+        {{ end }}
+        <div class="btn-row">
+          <a class="btn btn--primary" href="{{ $site.links.cv | relURL }}">Download CV</a>
+          <a class="btn btn--ghost" href="{{ $site.links.scholar }}">Google Scholar</a>
+          <a class="btn btn--ghost" href="{{ $site.links.github }}">GitHub</a>
+          <a class="btn btn--ghost" href="{{ $site.links.linkedin }}">LinkedIn</a>
+          <a class="btn btn--ghost" href="mailto:{{ site.Params.email }}">Email</a>
+        </div>
+      </div>
+      <figure class="hero__photo">
+        <img src="{{ "images/headshot.jpg" | relURL }}" width="800" height="800" alt="George A. Tollefson" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <h2>About</h2>
+    <p class="lead">{{ $site.about.lead | markdownify }}</p>
+    <ul class="about-list">
+      {{ range $site.about.bullets }}
+      <li><strong>{{ .label }}:</strong> {{ .text | markdownify }}</li>
+      {{ end }}
+    </ul>
+    <p class="meta-line">{{ $site.about.education }}</p>
+    {{ with $site.about.awards }}
+    <ul class="about-awards">
+      {{ range . }}<li>{{ . }}</li>{{ end }}
+    </ul>
+    {{ end }}
+  </section>
+
+  <section id="work" class="section">
+    <h2>What I do</h2>
+    <div class="card-grid card-grid--3">
+      {{ range $emphasis.what_i_do }}
+      <a class="card card--link" href="#{{ .anchor }}">
+        <h3>{{ .title }}</h3>
+        <p>{{ index .lines 0 }}</p>
+        <p>{{ index .lines 1 }}</p>
+      </a>
+      {{ end }}
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>How I do it</h2>
+    <div class="workflow">
+      {{ range $i, $step := $site.workflow.steps }}
+      <div class="workflow__step">
+        <span class="workflow__label">{{ $step }}</span>
+        <span class="workflow__detail">{{ index $site.workflow.detail $i }}</span>
+      </div>
+      {{ if lt $i (sub (len $site.workflow.steps) 1) }}<span class="workflow__arrow" aria-hidden="true">→</span>{{ end }}
+      {{ end }}
+    </div>
+    <div class="skill-grid">
+      {{ range $site.skill_groups }}
+      <div class="skill-group">
+        <h3>{{ .name }}</h3>
+        <ul>
+          {{ range .items }}<li>{{ . }}</li>{{ end }}
+        </ul>
+      </div>
+      {{ end }}
+    </div>
+  </section>
+
+  <section id="selected-work" class="section">
+    <h2>Selected work</h2>
+    <div class="card-grid card-grid--2">
+      {{ range $emphasis.featured_papers }}
+        {{- $id := . -}}
+        {{- range $pubs -}}
+          {{- if eq .id $id -}}
+            {{- $fc := index $copy $id -}}
+            <article class="card card--paper">
+              <div class="paper-figure" role="img" aria-label="Figure placeholder for {{ .title }}">
+                <span>Figure 1</span>
+              </div>
+              <h3><a href="{{ .url }}">{{ .title | markdownify }}</a></h3>
+              <p class="takeaway">{{ $fc.takeaway }}</p>
+              <p><strong>My role:</strong> {{ $fc.my_role }}</p>
+              <ul class="chips chips--sm">
+                {{ range .tags }}<li>{{ . }}</li>{{ end }}
+              </ul>
+              <p class="paper-links">
+                <a href="{{ .url }}">DOI</a>
+                {{ with .preprint_doi }}<a href="https://doi.org/{{ . }}">Preprint</a>{{ end }}
+              </p>
+              {{ if eq .authorship "co-first" }}<p class="footnote">* Co-first author.</p>{{ end }}
+              {{ if eq .authorship "first" }}<p class="footnote">First author.</p>{{ end }}
+            </article>
+          {{- end -}}
+        {{- end -}}
+      {{ end }}
+    </div>
+  </section>
+
+  <section id="software" class="section">
+    <h2>Software</h2>
+    <div class="tool-list">
+      {{ range $emphasis.tools_order }}
+        {{- $orderName := . -}}
+        {{- range site.Data.tools.tools -}}
+          {{- if eq .name $orderName -}}
+          <article class="card card--tool">
+            <h3>{{ .name }}</h3>
+            <p>{{ .one_liner }}</p>
+            <p><strong>My role:</strong> {{ .role }}{{ with .status }} · <em>{{ . }}</em>{{ end }}</p>
+            {{ with .adoption }}<p class="meta-line">{{ . }}</p>{{ end }}
+            <p class="paper-links">
+              {{ if and .repo (not (strings.Contains .repo "CONFIRM")) (ne .repo "none (internal)") }}
+              <a href="{{ .repo }}">GitHub</a>
+              {{ end }}
+              {{ with .docs }}<a href="{{ . }}">Docs</a>{{ end }}
+              {{ with .paper_doi }}<a href="https://doi.org/{{ . }}">Paper</a>{{ end }}
+            </p>
+          </article>
+          {{- end -}}
+        {{- end -}}
+      {{ end }}
+    </div>
+    <p class="meta-line">MIPTools manuscript in preparation — do not cite as a peer-reviewed publication.</p>
+  </section>
+
+  <section id="experience" class="section">
+    <h2>Experience</h2>
+    <ul class="timeline">
+      {{ range site.Data.experience.positions }}
+      <li>
+        <div class="timeline__head">
+          <strong>{{ .title }}</strong> · {{ .org }}
+          <span class="timeline__dates">{{ .start }} – {{ .end }}</span>
+        </div>
+        <p>{{ .note }}</p>
+      </li>
+      {{ end }}
+    </ul>
+    <p class="meta-line"><strong>Leadership:</strong> {{ site.Data.experience.leadership }}</p>
+  </section>
+
+  <section id="publications" class="section">
+    <h2>All publications</h2>
+    <p class="meta-line">12 peer-reviewed papers{{ with site.Data.biblio.manuscripts_in_preparation }}; MIPTools listed under Software, not counted here{{ end }}.</p>
+    <div class="filter-row" role="group" aria-label="Filter publications">
+      {{ range $site.pub_filters }}
+      <button type="button" class="filter-btn{{ if eq .id "all" }} is-active{{ end }}" data-pub-filter="{{ .id }}" aria-pressed="{{ if eq .id "all" }}true{{ else }}false{{ end }}">{{ .label }}</button>
+      {{ end }}
+    </div>
+    <ol class="pub-list">
+      {{ range $pubs }}
+      {{- $pub := . -}}
+      {{- $filterIds := slice -}}
+      {{- range $f := $site.pub_filters -}}
+        {{- if ne $f.id "all" -}}
+          {{- $m := $f.match -}}
+          {{- if reflect.IsSlice $m -}}
+            {{- range $m -}}
+              {{- if in $pub.tags . -}}
+                {{- $filterIds = $filterIds | append $f.id -}}
+              {{- end -}}
+            {{- end -}}
+          {{- else -}}
+            {{- if in $pub.tags $m -}}
+              {{- $filterIds = $filterIds | append $f.id -}}
+            {{- end -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+      <li data-pub-tags="{{ delimit $filterIds "|" }}" class="pub-item">
+        <p>
+          {{ .authors }}. {{ .title | markdownify }}
+          <em>{{ .journal }}</em>. {{ .citation_detail }}.
+          <a href="{{ .url }}">doi:{{ .doi }}</a>
+          {{ if eq .authorship "first" }}<strong> (First author)</strong>{{ end }}
+          {{ if eq .authorship "co-first" }}<strong> (* Co-first author)</strong>{{ end }}
+        </p>
+        {{ with .preprint_doi }}<p class="meta-line"><a href="https://doi.org/{{ . }}">Preprint</a></p>{{ end }}
+      </li>
+      {{ end }}
+    </ol>
+  {{ with site.Data.biblio.conference_abstracts }}
+    <h3>Conference abstract</h3>
+    <ol class="pub-list pub-list--abstracts">
+      {{ range . }}
+      <li>
+        <p>{{ .citation | markdownify }} <a href="{{ .url }}">DOI</a></p>
+      </li>
+      {{ end }}
+    </ol>
+  {{ end }}
+    <p class="footnote">* Co-first author on Scaffa et al., <em>Antioxidants</em> 2022 (HO-1 DNA binding).</p>
+  </section>
+
+  <section id="contact" class="section section--contact">
+    <h2>Contact</h2>
+    <p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+    <ul class="contact-links">
+      <li><a href="{{ $site.links.linkedin }}">LinkedIn</a></li>
+      <li><a href="{{ $site.links.github }}">GitHub</a></li>
+      <li><a href="{{ $site.links.scholar }}">Google Scholar</a></li>
+      <li><a href="{{ $site.links.orcid }}">ORCID</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>© {{ now.Year }} George A. Tollefson</p>
+</footer>
+{{ end }}
