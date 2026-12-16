@@ -11,4 +11,6 @@ Master copies for **Selected work** cards. Hugo does not serve files from `conte
 | `viva_figure.webp` | `tollefson-viva-2019` | `/images/figures/tollefson-viva-2019.webp` |
 | `viva_software.png` | (optional; not wired) | UI screenshot — use for software section later if desired |
 
-Still using PMC download until you add a file: `zeleke-plospath-2025`. No figure yet: `juliano-ajtmh-2025`.
+| `emerging_rdt_622I.PNG` | `zeleke-plospath-2025` | `/images/figures/zeleke-plospath-2025.png` |
+
+No figure yet: `juliano-ajtmh-2025`.

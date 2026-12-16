@@ -60,8 +60,8 @@ peer_reviewed:
     takeaway: "[GEORGE TO CONFIRM] Artemisinin partial-resistance mutation kelch13 R622I is common in northern Ethiopia and increasingly co-occurs with parasites that evade HRP2-based rapid tests."
     publisher: "PLOS"
     figure1_license: "CC BY (verify)"
-    figure1: "/images/figures/zeleke-plospath-2025.jpg"
-    figure1_source: "PMC / PLOS Pathogens Figure 1"
+    figure1: "/images/figures/zeleke-plospath-2025.png"
+    figure1_source: "Figure 1 (author-provided; PLOS Pathog)"
 
   - id: juliano-ajtmh-2025
     year: 2025
