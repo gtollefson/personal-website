@@ -244,6 +244,12 @@
       <li><a href="{{ $site.links.github }}">GitHub</a></li>
       <li><a href="{{ $site.links.scholar }}">Google Scholar</a></li>
       <li><a href="{{ $site.links.orcid }}">ORCID</a></li>
+      {{- with $site.links.brown_profile -}}
+      <li><a href="{{ . }}">Brown Pathobiology</a></li>
+      {{- end -}}
+      {{- with $site.links.lab_profile -}}
+      <li><a href="{{ . }}">Bailey Lab</a></li>
+      {{- end -}}
     </ul>
   </section>
 </main>

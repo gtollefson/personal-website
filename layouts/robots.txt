@@ -1,0 +1,6 @@
+{{- $seo := site.Data.site.seo -}}
+{{- $base := strings.TrimSuffix "/" ($seo.canonical_url | default site.BaseURL) -}}
+User-agent: *
+Allow: /
+
+Sitemap: {{ $base }}/sitemap.xml

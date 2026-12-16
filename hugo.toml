@@ -1,14 +1,19 @@
+# Canonical public URL (Netlify). When you add a custom domain, change this and site.yaml seo.canonical_url to match.
 baseURL = "https://george-tollefson.netlify.app/"
 languageCode = "en-us"
 title = "George A. Tollefson"
 enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
 
+[sitemap]
+  changefreq = "monthly"
+  priority = 1.0
+
 # Legacy Wowchemy content kept for reference; not published.
 ignoreFiles = [
   "building_resources",
   "Tollefson_website_bundle",
-  "authors",
+  "^authors/",
   "home",
   "publication",
   "blog",
@@ -27,7 +32,7 @@ ignoreFiles = [
 
 [params]
   email = "george_tollefson@brown.edu"
-  description = "Pathobiology PhD candidate at Brown — human disease genetics, genomic surveillance, and reproducible pipelines."
+  description = "Pathobiology PhD candidate at Brown University — human genetics, computational biology, genomic surveillance, and NGS pipelines (Snakemake, HPC). NIH F31."
 
 [markup]
   [markup.goldmark]

@@ -9,12 +9,25 @@ page_enter:
   enabled: true
   loader_ms: 1000
 
+# SEO / social previews (see layouts/partials/seo.html)
+seo:
+  # When a custom domain is live, set e.g. https://georgeatollefson.com/ and update hugo.toml baseURL to match.
+  canonical_url: ""
+  title: "George A. Tollefson · Computational Biology & Human Genetics | PhD Candidate, Brown"
+  description: "Pathobiology PhD candidate at Brown University — human genetics, computational biology, and pathogen genomic surveillance. Exome sequencing, NGS pipelines (Snakemake, HPC), molecular inversion probes, and malaria drug resistance. NIH F31. Tools: MIPTools, VIVA, INDELfindR."
+  job_title: "PhD Candidate, Pathobiology"
+  affiliation_name: "Brown University"
+  affiliation_url: "https://www.brown.edu"
+  og_image: "/images/headshot.png"
+
 links:
   cv: "/cv-resume/Tollefson_CV_Dec2026_web.pdf"
   scholar: "https://scholar.google.com/citations?hl=en&user=JAadwQIAAAAJ"
   github: "https://github.com/gtollefson"
   linkedin: "https://www.linkedin.com/in/georgeatollefson"
   orcid: "https://orcid.org/0000-0002-7924-7844"
+  brown_profile: "https://pathobiology.biomed.brown.edu/people/george-tollefson"
+  lab_profile: "https://baileylab.org/george"
 
 hero:
   name: "George A. Tollefson"
@@ -28,7 +41,7 @@ hero:
     - "Arnold Biological Pre-doctoral Fellowship · Brown (2023)"
 
 about:
-  lead: "I'm a Pathobiology PhD candidate at Brown who designs sequencing assays and builds the computational pipelines behind them. My work spans human disease genetics and pathogen genomic surveillance."
+  lead: "I'm a Pathobiology PhD candidate and computational biologist at Brown who designs sequencing assays and builds reproducible NGS pipelines on HPC. My work spans human genetics (exome sequencing, maternal–fetal disease) and pathogen genomic surveillance at population scale."
   bullets:
     - label: "Human genetics"
       text: "exome sequencing and network analyses of preeclampsia and preterm birth"
