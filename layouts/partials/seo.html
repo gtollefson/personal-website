@@ -1,0 +1,92 @@
+{{- $siteData := site.Data.site -}}
+{{- $seo := $siteData.seo -}}
+{{- $links := $siteData.links -}}
+{{- $base := urls.Parse ($seo.canonical_url | default site.BaseURL) -}}
+{{- $canonicalBase := strings.TrimSuffix "/" $base.String -}}
+{{- $pageURL := .Permalink | default (printf "%s/" $canonicalBase) -}}
+{{- if $seo.canonical_url -}}
+  {{- $pageURL = printf "%s/" $canonicalBase -}}
+{{- end -}}
+{{- $title := $seo.title | default site.Title -}}
+{{- $desc := $seo.description | default site.Params.description -}}
+{{- $ogImagePath := $seo.og_image | default "/images/headshot.png" -}}
+{{- $ogImage := printf "%s%s" $canonicalBase ($ogImagePath | relURL) -}}
+{{- $personId := printf "%s#person" (strings.TrimSuffix "/" $pageURL) -}}
+{{- $sameAs := slice -}}
+{{- with $links.linkedin }}{{ $sameAs = $sameAs | append . }}{{ end -}}
+{{- with $links.github }}{{ $sameAs = $sameAs | append . }}{{ end -}}
+{{- with $links.scholar }}{{ $sameAs = $sameAs | append . }}{{ end -}}
+{{- with $links.orcid }}{{ $sameAs = $sameAs | append . }}{{ end -}}
+{{- with $links.brown_profile }}{{ $sameAs = $sameAs | append . }}{{ end -}}
+{{- with $links.lab_profile }}{{ $sameAs = $sameAs | append . }}{{ end -}}
+
+<meta name="description" content="{{ $desc }}">
+<meta name="author" content="{{ $siteData.hero.name }}">
+<link rel="canonical" href="{{ $pageURL }}">
+
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="{{ $siteData.hero.name }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ $pageURL }}">
+<meta property="og:image" content="{{ $ogImage }}">
+<meta property="og:image:alt" content="{{ $siteData.hero.name }}">
+<meta property="og:locale" content="{{ site.LanguageCode | default "en_US" }}">
+<meta property="profile:first_name" content="George">
+<meta property="profile:last_name" content="Tollefson">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ $desc }}">
+<meta name="twitter:image" content="{{ $ogImage }}">
+{{- with $seo.twitter_site }}
+<meta name="twitter:site" content="{{ . }}">
+{{- end }}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": {{ $personId | jsonify }},
+      "name": {{ $siteData.hero.name | jsonify }},
+      "url": {{ $pageURL | jsonify }},
+      "image": {{ $ogImage | jsonify }},
+      "email": {{ site.Params.email | jsonify }},
+      "jobTitle": {{ $seo.job_title | jsonify }},
+      "description": {{ $desc | jsonify }},
+      "affiliation": {
+        "@type": "Organization",
+        "name": {{ $seo.affiliation_name | jsonify }},
+        "url": {{ $seo.affiliation_url | jsonify }}
+      },
+      "sameAs": {{ $sameAs | jsonify }},
+      "knowsAbout": [
+        "human genetics",
+        "computational biology",
+        "genomic surveillance",
+        "exome sequencing",
+        "next-generation sequencing",
+        "Snakemake",
+        "high-performance computing",
+        "Plasmodium falciparum",
+        "molecular inversion probes"
+      ]
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": {{ printf "%s#webpage" (strings.TrimSuffix "/" $pageURL) | jsonify }},
+      "url": {{ $pageURL | jsonify }},
+      "name": {{ $title | jsonify }},
+      "description": {{ $desc | jsonify }},
+      "mainEntity": { "@id": {{ $personId | jsonify }} },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": {{ $siteData.hero.name | jsonify }},
+        "url": {{ printf "%s/" $canonicalBase | jsonify }}
+      }
+    }
+  ]
+}
+</script>
