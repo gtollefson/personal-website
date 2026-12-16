@@ -44,7 +44,7 @@
         </div>
       </div>
       <figure class="hero__photo">
-        <img src="{{ "images/headshot.jpg" | relURL }}" width="800" height="800" alt="George A. Tollefson" loading="eager">
+        <img src="{{ "images/headshot.png" | relURL }}" width="932" height="1244" alt="George A. Tollefson" loading="eager">
       </figure>
     </div>
   </section>
@@ -110,9 +110,18 @@
           {{- if eq .id $id -}}
             {{- $fc := index $copy $id -}}
             <article class="card card--paper">
-              <div class="paper-figure" role="img" aria-label="Figure placeholder for {{ .title }}">
+              {{- $pub := . -}}
+              {{- with $pub.figure1 -}}
+              <figure class="paper-figure">
+                <a href="{{ $pub.url }}" class="paper-figure__link">
+                  <img src="{{ . | relURL }}" width="800" height="500" alt="Figure 1: {{ $pub.title | plainify }}" loading="lazy" decoding="async">
+                </a>
+              </figure>
+              {{- else -}}
+              <div class="paper-figure paper-figure--empty" role="img" aria-label="Figure 1 not yet added for {{ .title }}">
                 <span>Figure 1</span>
               </div>
+              {{- end -}}
               <h3><a href="{{ .url }}">{{ .title | markdownify }}</a></h3>
               <p class="takeaway">{{ $fc.takeaway }}</p>
               <p><strong>My role:</strong> {{ $fc.my_role }}</p>
@@ -156,7 +165,6 @@
         {{- end -}}
       {{ end }}
     </div>
-    <p class="meta-line">MIPTools manuscript in preparation — do not cite as a peer-reviewed publication.</p>
   </section>
 
   <section id="experience" class="section">
