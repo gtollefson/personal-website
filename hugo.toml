@@ -1,0 +1,35 @@
+baseURL = "https://george-tollefson.netlify.app/"
+languageCode = "en-us"
+title = "George A. Tollefson"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+# Legacy Wowchemy content kept for reference; not published.
+ignoreFiles = [
+  "building_resources",
+  "Tollefson_website_bundle",
+  "authors",
+  "home",
+  "publication",
+  "blog",
+  "project",
+  "courses",
+  "slides",
+  "event",
+  "admin",
+  "03_Tollefson_CV",
+  "Tollefson_website_bundle.zip",
+  "license.md",
+]
+
+[outputs]
+  home = ["HTML", "RSS"]
+
+[params]
+  email = "george_tollefson@brown.edu"
+  description = "Pathobiology PhD candidate at Brown — human disease genetics, genomic surveillance, and reproducible pipelines."
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true

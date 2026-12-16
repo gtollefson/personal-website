@@ -1,0 +1,21 @@
+positions:
+  - title: PhD Candidate
+    org: Bailey Lab, Brown University
+    location: Providence, RI
+    start: "Aug 2022"
+    end: "present"
+    note: "Pathobiology. Oliver Cromwell Gorton Arnold Biological Pre-doctoral Fellowship."
+  - title: Cancer Bioinformatics Research Assistant
+    org: Dr. Ece Uzun Lab, Rhode Island Hospital (Lifespan)
+    location: Providence, RI
+    start: "Mar 2021"
+    end: "May 2022"
+    note: "INDELfindR and ITS/16S clinical ID pipelines adopted by RIH labs; HPC pipelines for concurrent studies."
+  - title: Clinical Research Assistant
+    org: Dr. Alper Uzun Lab, Women & Infants Hospital of Rhode Island / Brown University
+    location: Providence, RI
+    start: "Jun 2017"
+    end: "Feb 2021"
+    note: "VIVA (first author); severe preeclampsia whole-exome sequencing; patient enrollment and analysis pipelines."
+
+leadership: "Founder, Pathobiology Graduate Program Bioinformatics Club (May 2022–present) · Graduate Student Council Executive Board, Social Chair (May 2025–present) · Pathobiology Department Representative, Graduate Student Council (Oct 2022–present)"

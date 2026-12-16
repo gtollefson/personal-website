@@ -1,0 +1,202 @@
+# Active emphasis profile: human_genetics | pipelines | surveillance
+profile: human_genetics
+
+intro:
+  enabled: true
+
+links:
+  cv: "/cv-resume/Tollefson_CV_Dec2026_web.pdf"
+  scholar: "https://scholar.google.com/citations?hl=en&user=JAadwQIAAAAJ"
+  github: "https://github.com/gtollefson"
+  linkedin: "https://www.linkedin.com/in/georgeatollefson"
+  orcid: "https://orcid.org/0000-0002-7924-7844"
+
+hero:
+  name: "George A. Tollefson"
+  tagline: "I build sequencing assays and the pipelines behind them, and turn thousands of samples into answers people can act on."
+  chips:
+    - "12 peer-reviewed papers"
+    - "4 tools built for others"
+    - "6,000-sample studies"
+
+about:
+  lead: "I'm a Pathobiology PhD candidate at Brown who designs sequencing assays and builds the computational pipelines behind them. My work spans human disease genetics and pathogen genomic surveillance."
+  bullets:
+    - label: "Human genetics"
+      text: "exome sequencing and network analyses of preeclampsia and preterm birth"
+    - label: "Tools I ship"
+      text: "MIPTools, VIVA, INDELfindR, built in Python, R, and Snakemake for others to run on HPC"
+    - label: "Scale"
+      text: "HPC pipelines for population-scale *P. falciparum* surveillance across Africa"
+    - label: "Bench to code"
+      text: "long-range PCR and nanopore assays I design, sequence, and analyze"
+  education: "PhD Pathobiology, Brown (expected Spring 2028) · BS Cell & Molecular Biology, URI (2016)"
+  fellowship: "Oliver Cromwell Gorton Arnold Biological Pre-doctoral Fellowship (Brown University, 2023)"
+
+workflow:
+  steps:
+    - "Sample"
+    - "Assay design"
+    - "Sequencing"
+    - "Pipelines"
+    - "Inference"
+    - "Output"
+  detail:
+    - "cohorts & surveillance"
+    - "long-range PCR, MIPs, library prep"
+    - "Illumina, Oxford Nanopore"
+    - "Snakemake, Singularity/Apptainer, SLURM on HPC"
+    - "R, Python"
+    - "prevalence maps, shipped tools"
+
+skill_groups:
+  - name: Languages
+    items: ["Python", "R", "Bash", "Julia"]
+  - name: Workflows & infrastructure
+    items: ["Snakemake", "Singularity/Apptainer", "SLURM/HPC", "Git"]
+  - name: Genomics
+    items:
+      - "variant calling & annotation"
+      - "NGS QC & alignment"
+      - "long-read ONT"
+      - "RNA-seq / DE"
+      - "splicing"
+  - name: Tools I've built
+    items: ["MIPTools", "VIVA", "INDELfindR", "Proteinarium"]
+
+pub_filters:
+  - id: all
+    label: "All"
+  - id: human-genetics
+    label: "Human genetics"
+    match: "Human genetics"
+  - id: pathogen
+    label: "Pathogen genomics"
+    match: "Pathogen genomics"
+  - id: tools
+    label: "Tools"
+    match: "Tools/Pipelines"
+  - id: omics
+    label: "Transcriptomics/Proteomics"
+    match: ["Transcriptomics", "Proteomics", "Structural modeling"]
+
+emphasis:
+  human_genetics:
+    what_i_do:
+      - id: human
+        title: "Human genetic architecture of disease"
+        lines:
+          - "Whole-exome and network analyses of severe preeclampsia and preterm birth."
+          - "Variant tools and pipelines adopted in hospital research labs."
+        anchor: selected-work
+      - id: surveillance
+        title: "Pathogen genomic surveillance at scale"
+        lines:
+          - "23-year Kenyan surveillance and continent-scale resistance mapping."
+          - "6,000-sample transmission modeling in Uganda (ongoing)."
+        anchor: selected-work
+      - id: tools
+        title: "Tools other scientists use"
+        lines:
+          - "MIPTools, VIVA, INDELfindR, and Proteinarium."
+          - "Snakemake + containers on HPC, documented for collaborators."
+        anchor: software
+    featured_papers:
+      - tollefson-viva-2019
+      - schuster-frontgenet-2022
+      - scaffa-antioxidants-2022
+      - tollefson-kenya-2026
+      - young-lancetid-2026
+      - zeleke-plospath-2025
+    tools_order:
+      - VIVA (VIsualization of VAriants)
+      - INDELfindR
+      - Proteinarium
+      - MIPTools
+
+  pipelines:
+    what_i_do:
+      - id: tools
+        title: "Tools other scientists use"
+        lines:
+          - "End-to-end MIP workflows, VCF visualization, and INDEL calling."
+          - "Hospital labs run pipelines I built for routine genomics."
+        anchor: software
+      - id: surveillance
+        title: "Pathogen genomic surveillance at scale"
+        lines:
+          - "Population-scale *P. falciparum* surveillance across Africa."
+          - "Reproducible Snakemake workflows in containers."
+        anchor: selected-work
+      - id: human
+        title: "Human genetic architecture of disease"
+        lines:
+          - "Exome sequencing and network analysis in maternal-fetal disease."
+          - "Five years of hospital-based human genetics prior to PhD."
+        anchor: selected-work
+    featured_papers:
+      - tollefson-kenya-2026
+      - tollefson-viva-2019
+      - juliano-ajtmh-2025
+      - young-lancetid-2026
+      - schuster-frontgenet-2022
+      - zeleke-plospath-2025
+    tools_order:
+      - MIPTools
+      - VIVA (VIsualization of VAriants)
+      - INDELfindR
+      - Proteinarium
+
+  surveillance:
+    what_i_do:
+      - id: surveillance
+        title: "Pathogen genomic surveillance at scale"
+        lines:
+          - "First-author 23-year Kenyan drug-resistance surveillance."
+          - "Lancet ID resistance mapping and Ethiopia *kelch13* epidemiology."
+        anchor: selected-work
+      - id: tools
+        title: "Tools other scientists use"
+        lines:
+          - "MIPTools for targeted sequencing from design to prevalence maps."
+          - "Pipelines on SLURM with Singularity/Apptainer."
+        anchor: software
+      - id: human
+        title: "Human genetic architecture of disease"
+        lines:
+          - "Exome and network genetics of pregnancy complications."
+          - "Same variant-analysis skill set applied at population scale."
+        anchor: selected-work
+    featured_papers:
+      - tollefson-kenya-2026
+      - young-lancetid-2026
+      - zeleke-plospath-2025
+      - juliano-ajtmh-2025
+      - tollefson-viva-2019
+      - schuster-frontgenet-2022
+    tools_order:
+      - MIPTools
+      - VIVA (VIsualization of VAriants)
+      - INDELfindR
+      - Proteinarium
+
+# Display text for featured cards (overrides draft YAML markers)
+featured_copy:
+  tollefson-kenya-2026:
+    takeaway: "Over 23 years, Kenyan parasite drug-resistance mutations tracked each national change in frontline antimalarial policy."
+    my_role: "First author. Led analysis of 625 infections (1998–2021) with an 815-probe MIP panel across 14 drug-resistance genes; statistical comparisons across three policy eras; figures and manuscript."
+  tollefson-viva-2019:
+    takeaway: "VIVA makes large multi-sample VCF files easy to inspect from the command line or Jupyter."
+    my_role: "First author. Designed and developed VIVA (Julia) for visualizing and filtering genotype and depth data across samples."
+  schuster-frontgenet-2022:
+    takeaway: "Protein-network analysis of exome variants highlights pathways in severe preeclampsia."
+    my_role: "Second author. WES variant-calling and annotation pipeline; enrolled 150+ patients in the clinical study; network analysis."
+  young-lancetid-2026:
+    takeaway: "Continent-wide spatiotemporal maps quantify *kelch13* artemisinin partial-resistance markers across Africa."
+    my_role: "Co-author. Contributed to spatiotemporal modeling and manuscript preparation."
+  zeleke-plospath-2025:
+    takeaway: "*kelch13* R622I is common in northern Ethiopia and increasingly co-occurs with parasites that evade HRP2-based rapid tests."
+    my_role: "Co-author. Contributed to genomic analysis and manuscript preparation."
+  scaffa-antioxidants-2022:
+    takeaway: "Computational and experimental evidence that HO-1 can bind DNA."
+    my_role: "Co-first author. Protein–DNA docking (ModelX) and stability modeling (FoldX); genomic analysis."

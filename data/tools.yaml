@@ -1,0 +1,50 @@
+# Software George built or co-built. Order is controlled per role by the site's YAML config.
+# Fields marked [CONFIRM] are drafts: ask George before publishing.
+tools:
+  - name: MIPTools
+    repo: "https://github.com/bailey-lab/MIPTools"
+    docs: "https://miptools.readthedocs.io"
+    role: "Co-developer and first author"
+    status: "Manuscript in preparation"
+    one_liner: "End-to-end framework for molecular inversion probe (MIP) targeted sequencing, from probe design to geographic prevalence maps."
+    details:
+      - "Probe panel design that avoids population variants and host-genome binding while capturing paralogous targets"
+      - "UMI-based read processing and cross-sample contamination removal"
+      - "Haplotype clustering within and across samples (resolves minority clones in polyclonal infections)"
+      - "Population-level variant calling (FreeBayes) and functional annotation"
+      - "Interactive QC reports with automated re-sequencing recommendations"
+      - "Prevalence estimation and choropleth mapping by administrative region"
+    stack: [Python, Snakemake, "Singularity/Apptainer", "Jupyter", "HPC/SLURM"]
+    license: MIT
+    tags: ["Tools/Pipelines", "Pathogen genomics"]
+    do_not_state: "Benchmark numbers (sample counts, runtimes) until George confirms them."
+
+  - name: VIVA (VIsualization of VAriants)
+    repo: "https://github.com/compbiocore/VariantVisualization.jl"
+    paper_doi: "10.1038/s41598-019-49114-z"
+    role: "Lead developer and first author"
+    one_liner: "Command-line tool for visualizing and filtering genotype and read-depth data in multi-sample VCF files."
+    stack: [Julia]
+    tags: ["Tools/Pipelines", "Human genetics"]
+
+  - name: INDELfindR
+    repo: "https://github.com/TranslationalBioinformaticsLab/INDELfindR"
+    role: "Developer"
+    one_liner: "R package and executable for calling complex insertion-deletion (INDEL) variants from NGS data, using a novel detection algorithm with parallel processing."
+    adoption: "Implemented by the Rhode Island Hospital Cancer Bioinformatics Laboratory (per CV)."
+    stack: [R]
+    tags: ["Tools/Pipelines", "Cancer genomics"]
+
+  - name: Proteinarium
+    repo: "[CONFIRM link]"
+    paper_doi: "10.1016/j.ygeno.2020.07.028"
+    role: "Co-author"
+    one_liner: "Multi-sample protein-protein interaction network analysis and visualization tool."
+    tags: ["Tools/Pipelines", "Human genetics"]
+
+  - name: "Clinical ITS/16S species-identification pipeline"
+    repo: "none (internal)"
+    role: "Developer and operator"
+    one_liner: "Pipeline for species-level identification of clinical fungal and bacterial isolates from ITS and 16S amplicon data."
+    adoption: "Implemented by the Rhode Island Hospital Microbiology Identification Laboratory (per CV)."
+    show_on_site: "optional: one line under Experience, not a card"

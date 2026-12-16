@@ -1,0 +1,71 @@
+My papers:
+George Tollefson
+PhD Student in Pathobiology, Brown University
+Verified email at brown.edu
+genomicsbioinformaticssoftware developmentmalariacancer
+Title	
+Cited by
+Year
+VIVA (VIsualization of VAriants): a VCF file visualization tool
+GA Tollefson, J Schuster, F Gelin, A Agudelo, A Ragavendran, I Restrepo, ...
+Scientific Reports 9 (1), 12648
+31	2019
+Proteinarium: Multi-sample protein-protein interaction analysis and visualization tool
+D Armanious, J Schuster, GA Tollefson, A Agudelo, AT DeWan, S Istrail, ...
+Genomics 112 (6), 4288-4296
+17	2020
+Transcriptomic analysis delineates preterm prelabor rupture of membranes from preterm labor in preterm fetal membranes
+LA Underhill, JM Mennella, GA Tollefson, A Uzun, BE Lechner
+BMC medical genomics 17 (1), 72
+12	2024
+Identification of heme oxygenase-1 as a putative DNA-binding protein
+A Scaffa, GA Tollefson, H Yao, S Rizal, J Wallace, N Oulhen, JF Carr, ...
+Antioxidants 11 (11), 2135
+11	2022
+Protein network analysis of whole exome sequencing of severe preeclampsia
+J Schuster, GA Tollefson, V Zarate, A Agudelo, J Stabila, A Ragavendran, ...
+Frontiers in Genetics 12, 765985
+10	2022
+High prevalence and emerging positive association of kelch13 R622I and HRP2-based RDT negativity in Plasmodium falciparum in northern Ethiopia
+AJ Zeleke, AA Fola, GA Tollefson, K Niaré, A Leonetti, O Taropawala, ...
+PLoS Pathogens 21 (12), e1013771
+8	2025
+Transcription profiles associated with inducible adhesion in Candida parapsilosis
+JM Bliss, GA Tollefson, A Cuevas, SJ Longley, MN Neale, A Uzun, ...
+Msphere 6 (1), 10.1128/msphere. 01071-20
+8	2021
+Artemisinin resistant kelch13 R622I and RDT negativity approaching predominance in northern Ethiopia and emerging C580Y of African origin threaten falciparum malaria control
+AJ Zeleke, AA Fola, GA Tollefson, K Niaré, A Leonetti, O Taropawala, ...
+medRxiv
+6	2025
+Proteomic analysis of a murine model of lung hypoplasia induced by oligohydramnios
+T Najrana, N Ahsan, R Abu‐Eid, A Uzun, L Noble, G Tollefson, ...
+Pediatric pulmonology 56 (8), 2740-2750
+5	2021
+Mapping the prevalence of molecular markers of Plasmodium falciparum artemisinin partial resistance in Africa: a systematic review and spatiotemporal modelling study
+NW Young, CPG Meier-Scherling, G Cuomo-Dannenburg, GA Tollefson, ...
+The Lancet Infectious Diseases
+4	2026
+Toward setting minimum and optimal data to report for malaria molecular surveillance with targeted sequencing: the “what” and “why”
+JJ Juliano, CPG Meier-Scherling, NW Young, GA Tollefson, SV Connelly, ...
+The American Journal of Tropical Medicine and Hygiene 113 (6), 1169
+2	2025
+Protein interaction networks define the genetic architecture of preterm birth
+A Uzun, JS Schuster, J Stabila, V Zarate, GA Tollefson, A Agudelo, ...
+Scientific Reports 12 (1), 438
+1	2022
+Two decades of molecular surveillance in Kenya reveal shifting Plasmodium falciparum drug resistance mutations linked to frontline drug changes
+GA Tollefson, BH Opot, TK Maina, DW Juma, RO Okoth, JA Juma, ...
+The American Journal of Tropical Medicine and Hygiene 1 (aop)
+2026
+Mapping the prevalence of molecular markers of Plasmodium falciparum artemisinin partial resistance in Africa: a spatial-temporal modelling study
+CPG Meier-Scherling, G Cuomo-Dannenburg, GA Tollefson, SV Connelly, ...
+2025
+DDEL-04. MODULATION OF THE BLOOD-TUMOR BARRIER FOR IMPROVED DRUG DELIVERY IN GLIOBLASTOMA
+JL Jimenez-Macias, Z Xu, D Anthony, A Brodsky, G Tollefson, W Hawkins, ...
+Neuro-Oncology 25 (Supplement_5), v101-v102
+2023
+Integrated Protein Network Analysis of Whole Exome Sequencing Study of Severe Preeclampsia
+J Schuster, GA Tollefson, V Zarate, A Agudelo, J Stabila, A Ragavendran, ...
+medRxiv, 2020.11. 23.20236885
+2020
