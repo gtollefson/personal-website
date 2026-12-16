@@ -116,9 +116,6 @@
                 <a href="{{ $pub.url }}" class="paper-figure__link">
                   <img src="{{ . | relURL }}" width="800" height="500" alt="Figure 1: {{ $pub.title | plainify }}" loading="lazy" decoding="async">
                 </a>
-                {{- with $pub.figure1_source -}}
-                <figcaption class="paper-figure__credit">Figure 1 · {{ . }}</figcaption>
-                {{- end -}}
               </figure>
               {{- else -}}
               <div class="paper-figure paper-figure--empty" role="img" aria-label="Figure 1 not yet added for {{ .title }}">
@@ -168,7 +165,6 @@
         {{- end -}}
       {{ end }}
     </div>
-    <p class="meta-line">MIPTools manuscript in preparation — do not cite as a peer-reviewed publication.</p>
   </section>
 
   <section id="experience" class="section">
