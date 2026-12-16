@@ -20,6 +20,8 @@ peer_reviewed:
     takeaway: "Over 23 years, Kenyan parasite drug-resistance mutations tracked each national change in frontline antimalarial policy."
     publisher: "ASTMH (AJTMH)"
     figure1_license: "Check article page ('View license' link)"
+    figure1: "/images/figures/tollefson-kenya-2026.webp"
+    figure1_source: "PMC open-access full text (Figure 1)"
 
   - id: young-lancetid-2026
     year: 2026
@@ -37,7 +39,9 @@ peer_reviewed:
     my_role: "Co-author. [GEORGE TO DESCRIBE specific contribution]"
     takeaway: "[GEORGE TO CONFIRM] Continent-wide spatiotemporal maps of kelch13 artemisinin partial-resistance marker prevalence across Africa."
     publisher: "Elsevier (The Lancet)"
-    figure1_license: "Possibly not CC BY: check; may need permission or a self-drawn schematic"
+    figure1_license: "Preprint CC BY; verify against published Lancet ID figure terms if replacing"
+    figure1: "/images/figures/young-lancetid-2026.jpg"
+    figure1_source: "medRxiv preprint Figure 1 (10.64898/2025.12.22.25342873)"
 
   - id: zeleke-plospath-2025
     year: 2025
@@ -56,6 +60,8 @@ peer_reviewed:
     takeaway: "[GEORGE TO CONFIRM] Artemisinin partial-resistance mutation kelch13 R622I is common in northern Ethiopia and increasingly co-occurs with parasites that evade HRP2-based rapid tests."
     publisher: "PLOS"
     figure1_license: "CC BY (verify)"
+    figure1: "/images/figures/zeleke-plospath-2025.jpg"
+    figure1_source: "PMC / PLOS Pathogens Figure 1"
 
   - id: juliano-ajtmh-2025
     year: 2025
@@ -110,6 +116,8 @@ peer_reviewed:
     takeaway: "[GEORGE TO CONFIRM] Computational and experimental evidence that HO-1 can bind DNA."
     publisher: "MDPI"
     figure1_license: "CC BY (verify)"
+    figure1: "/images/figures/scaffa-antioxidants-2022.jpg"
+    figure1_source: "PMC / Antioxidants Figure 1"
 
   - id: schuster-frontgenet-2022
     year: 2022
@@ -128,6 +136,8 @@ peer_reviewed:
     takeaway: "[GEORGE TO CONFIRM] Protein-network analysis of exome variants highlights pathways in severe preeclampsia."
     publisher: "Frontiers"
     figure1_license: "CC BY (verify)"
+    figure1: "/images/figures/schuster-frontgenet-2022.jpg"
+    figure1_source: "PMC / Frontiers in Genetics Figure 1"
 
   - id: uzun-scirep-2022
     year: 2022
@@ -218,6 +228,8 @@ peer_reviewed:
     takeaway: "VIVA makes large multi-sample VCF files easy to inspect visually, from the command line or Jupyter."
     publisher: "Springer Nature"
     figure1_license: "CC BY (verify)"
+    figure1: "/images/figures/tollefson-viva-2019.jpg"
+    figure1_source: "PMC / Scientific Reports Figure 1"
 
 manuscripts_in_preparation:
   - id: tollefson-miptools

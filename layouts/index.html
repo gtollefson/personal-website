@@ -110,9 +110,21 @@
           {{- if eq .id $id -}}
             {{- $fc := index $copy $id -}}
             <article class="card card--paper">
-              <div class="paper-figure" role="img" aria-label="Figure placeholder for {{ .title }}">
+              {{- $pub := . -}}
+              {{- with $pub.figure1 -}}
+              <figure class="paper-figure">
+                <a href="{{ $pub.url }}" class="paper-figure__link">
+                  <img src="{{ . | relURL }}" width="800" height="500" alt="Figure 1: {{ $pub.title | plainify }}" loading="lazy" decoding="async">
+                </a>
+                {{- with $pub.figure1_source -}}
+                <figcaption class="paper-figure__credit">Figure 1 · {{ . }}</figcaption>
+                {{- end -}}
+              </figure>
+              {{- else -}}
+              <div class="paper-figure paper-figure--empty" role="img" aria-label="Figure 1 not yet added for {{ .title }}">
                 <span>Figure 1</span>
               </div>
+              {{- end -}}
               <h3><a href="{{ .url }}">{{ .title | markdownify }}</a></h3>
               <p class="takeaway">{{ $fc.takeaway }}</p>
               <p><strong>My role:</strong> {{ $fc.my_role }}</p>
