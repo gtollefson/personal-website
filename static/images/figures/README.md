@@ -1,7 +1,7 @@
-# Selected-work Figure 1 thumbnails
+# Figure 1 thumbnails (public site)
 
-Images are pulled from **open-access** full text (mostly PMC) or **medRxiv** preprints where noted in `data/biblio.yaml` (`figure1_source`).
+Served on the homepage **Selected work** section. Paths are set in `data/biblio.yaml` → `figure1`.
 
-Before swapping in publisher figures for non–CC BY journals, confirm license on the article page. Juliano AJTMH 2025 has no Figure 1 wired yet (PMC HTML has no extractable figure asset for that article).
+**Author-provided originals** live in `content/building_resources/pub_figures/`. When you replace a figure there, copy (or sync) to this folder using the filenames in `pub_figures/README.md`.
 
-Replace or refresh files here and update `figure1` paths in `data/biblio.yaml`.
+Zeleke PLOS paper still uses the PMC-sourced `zeleke-plospath-2025.jpg` until a file is added under `pub_figures/`.

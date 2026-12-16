@@ -20,8 +20,8 @@ peer_reviewed:
     takeaway: "Over 23 years, Kenyan parasite drug-resistance mutations tracked each national change in frontline antimalarial policy."
     publisher: "ASTMH (AJTMH)"
     figure1_license: "Check article page ('View license' link)"
-    figure1: "/images/figures/tollefson-kenya-2026.webp"
-    figure1_source: "PMC open-access full text (Figure 1)"
+    figure1: "/images/figures/tollefson-kenya-2026.jpg"
+    figure1_source: "Figure 1 (author-provided; AJTMH)"
 
   - id: young-lancetid-2026
     year: 2026
@@ -41,7 +41,7 @@ peer_reviewed:
     publisher: "Elsevier (The Lancet)"
     figure1_license: "Preprint CC BY; verify against published Lancet ID figure terms if replacing"
     figure1: "/images/figures/young-lancetid-2026.jpg"
-    figure1_source: "medRxiv preprint Figure 1 (10.64898/2025.12.22.25342873)"
+    figure1_source: "Figure 1 (author-provided; Lancet Infect Dis / preprint)"
 
   - id: zeleke-plospath-2025
     year: 2025
@@ -116,8 +116,8 @@ peer_reviewed:
     takeaway: "[GEORGE TO CONFIRM] Computational and experimental evidence that HO-1 can bind DNA."
     publisher: "MDPI"
     figure1_license: "CC BY (verify)"
-    figure1: "/images/figures/scaffa-antioxidants-2022.jpg"
-    figure1_source: "PMC / Antioxidants Figure 1"
+    figure1: "/images/figures/scaffa-antioxidants-2022.png"
+    figure1_source: "Figure 1 (author-provided; Antioxidants)"
 
   - id: schuster-frontgenet-2022
     year: 2022
@@ -136,8 +136,8 @@ peer_reviewed:
     takeaway: "[GEORGE TO CONFIRM] Protein-network analysis of exome variants highlights pathways in severe preeclampsia."
     publisher: "Frontiers"
     figure1_license: "CC BY (verify)"
-    figure1: "/images/figures/schuster-frontgenet-2022.jpg"
-    figure1_source: "PMC / Frontiers in Genetics Figure 1"
+    figure1: "/images/figures/schuster-frontgenet-2022.webp"
+    figure1_source: "Figure 1 (author-provided; Front Genet)"
 
   - id: uzun-scirep-2022
     year: 2022
@@ -228,8 +228,8 @@ peer_reviewed:
     takeaway: "VIVA makes large multi-sample VCF files easy to inspect visually, from the command line or Jupyter."
     publisher: "Springer Nature"
     figure1_license: "CC BY (verify)"
-    figure1: "/images/figures/tollefson-viva-2019.jpg"
-    figure1_source: "PMC / Scientific Reports Figure 1"
+    figure1: "/images/figures/tollefson-viva-2019.webp"
+    figure1_source: "Figure 1 (author-provided; Sci Rep)"
 
 manuscripts_in_preparation:
   - id: tollefson-miptools
